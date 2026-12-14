@@ -1,0 +1,25 @@
+{
+  "bones": 32,
+  "mesh_objects": [
+    [
+      "Orange_Tabby_Body",
+      33363
+    ],
+    [
+      "Icosphere",
+      42
+    ]
+  ],
+  "actions": [
+    "Dance",
+    "Doze",
+    "Idle",
+    "Listen",
+    "Meow",
+    "Run",
+    "Sit",
+    "Trot",
+    "Walk"
+  ],
+  "render_engine": "CYCLES"
+}

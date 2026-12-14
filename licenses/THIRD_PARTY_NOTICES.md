@@ -1,0 +1,4 @@
+# Third-party asset notice
+**Orange Tabby** by **vinish.dev**. Source: https://vinish.dev/free-3d-models/cats ; downloaded https://vinish-models.pages.dev/cats/orange-tabby.glb on 2026-12-10. License: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Source GLB contains matching copyright and license metadata. Original SHA256: 938b950708fe72e521524b0760951eefc0a0e032d64cb727931d3ab3e4bf8534.
+
+Adapted for Billu: original coat vertex colors kept where unmodified, with white markings on chest, muzzle and paws; added Listen, Dance and seated Doze; simplified eye material. Rig, mesh, fur detail and six original animation clips derive from the credited asset. Retain the attribution, link to the license and note modifications in app credits and any redistributed model.

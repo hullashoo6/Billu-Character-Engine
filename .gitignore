@@ -1,0 +1,6 @@
+.tool-cache/
+node_modules/
+__pycache__/
+*.blend1
+previews/first-view.png
+previews/coat-mask.png

@@ -1,0 +1,59 @@
+{
+  "schema": "billu.atlas.v1",
+  "art": "Original ginger-and-white pocket study",
+  "fps": 24,
+  "cellPx": [
+    160,
+    160
+  ],
+  "originPx": [
+    102,
+    143
+  ],
+  "suggestedWidthDp": 84,
+  "alpha": "straight",
+  "clips": {
+    "idle": {
+      "image": "billu-idle.webp",
+      "frames": 77,
+      "columns": 8,
+      "loop": true,
+      "next": null
+    },
+    "listen": {
+      "image": "billu-listen.webp",
+      "frames": 43,
+      "columns": 8,
+      "loop": false,
+      "next": "idle"
+    },
+    "knock": {
+      "image": "billu-knock.webp",
+      "frames": 84,
+      "columns": 8,
+      "loop": false,
+      "next": "idle",
+      "events": [
+        {
+          "frame": 40,
+          "name": "glass_tap",
+          "strength": 1.0
+        },
+        {
+          "frame": 55,
+          "name": "glass_tap",
+          "strength": 0.65
+        }
+      ]
+    },
+    "rest": {
+      "image": "billu-rest.webp",
+      "frames": 89,
+      "columns": 8,
+      "loop": true,
+      "next": null
+    }
+  },
+  "knockAudio": "optional; never autoplay",
+  "defaultKnock": "explicit trigger only"
+}

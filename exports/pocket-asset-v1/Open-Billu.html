@@ -1,0 +1,83 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>बिल्लू • Motion test</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4ece1;color:#402a20;font:15px system-ui,sans-serif}main{padding:16px;max-width:412px;margin:auto}h1{margin:0;font-size:33px}.phone{position:relative;height:min(67vh,600px);min-height:380px;margin:10px 0;border:6px solid #332824;border-radius:29px;overflow:hidden;background:linear-gradient(165deg,#eab694,#f8e3c9);padding:26px;font-size:16px}.phone h2{font-size:29px;margin:48px 0 4px}.phone i{display:block;background:#ffe9d2;border-radius:12px;width:100%;height:28px;margin-top:12px}.phone i:nth-of-type(2){width:78%}.phone i:nth-of-type(3){width:56%}canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#pet{position:absolute;bottom:12%;right:1%;height:32%;width:29%;background:transparent;border:0;cursor:pointer}button{font:inherit;color:inherit;background:#fffcf8;border:1px solid #b98368;border-radius:8px;padding:8px;cursor:pointer}button:focus-visible{outline:solid #693823}footer{font-size:12px;color:#71533e;margin-top:8px}
+</style></head><body><main><h1>बिल्लू</h1><div class="phone"><b>9:41</b><h2>सुप्रभात।</h2><p>बिल्लू अपने कोने में है।</p><i></i><i></i><i></i><canvas aria-label="नारंगी और सफ़ेद बिल्लू"></canvas><button id="pet" aria-label="बिल्लू को छुएँ"></button></div>
+<button data-c="knock">काँच थपथपाओ</button> <button data-c="rest">आराम करो</button> <button data-c="idle">जागो</button><footer>फ़ोन-आकार वाला नमूना · स्थानीय एनीमेशन</footer></main>
+<script>
+const data={
+  "schema": "billu.atlas.v1",
+  "art": "Original ginger-and-white pocket study",
+  "fps": 24,
+  "cellPx": [
+    160,
+    160
+  ],
+  "originPx": [
+    102,
+    143
+  ],
+  "suggestedWidthDp": 84,
+  "alpha": "straight",
+  "clips": {
+    "idle": {
+      "image": "billu-idle.webp",
+      "frames": 77,
+      "columns": 8,
+      "loop": true,
+      "next": null
+    },
+    "listen": {
+      "image": "billu-listen.webp",
+      "frames": 43,
+      "columns": 8,
+      "loop": false,
+      "next": "idle"
+    },
+    "knock": {
+      "image": "billu-knock.webp",
+      "frames": 84,
+      "columns": 8,
+      "loop": false,
+      "next": "idle",
+      "events": [
+        {
+          "frame": 40,
+          "name": "glass_tap",
+          "strength": 1.0
+        },
+        {
+          "frame": 55,
+          "name": "glass_tap",
+          "strength": 0.65
+        }
+      ]
+    },
+    "rest": {
+      "image": "billu-rest.webp",
+      "frames": 89,
+      "columns": 8,
+      "loop": true,
+      "next": null
+    }
+  },
+  "knockAudio": "optional; never autoplay",
+  "defaultKnock": "explicit trigger only"
+};
+const phone=document.querySelector('.phone'),can=phone.querySelector('canvas'),ctx=can.getContext('2d');
+const img={};for(const [k,v] of Object.entries(data.clips)){img[k]=new Image();img[k].src=v.image;}
+let w,h,d,clock=0,begin=0,old=0,mode='idle',ring=-100,hit=-1;
+function resize(){d=Math.min(devicePixelRatio,2);w=phone.clientWidth;h=phone.clientHeight;can.width=w*d;can.height=h*d;}
+function set(k){if(mode===k&&k==='knock')return;mode=k;begin=clock;hit=-1;phone.dataset.mode=k;}
+function loop(t){
+ requestAnimationFrame(loop);const elapsed=old?Math.min(t-old,50):0;old=t;if(document.hidden)return;clock+=elapsed;
+ let m=data.clips[mode],f=Math.floor((clock-begin)*data.fps/1000);
+ if(m.loop)f=f%m.frames;else if(f>=m.frames){set(m.next);m=data.clips[mode];f=0;}
+ const image=img[mode],px=Math.min(132,w*.38),x=w-px-6,y=h-px-Math.max(26,h*.09);
+ ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);
+ if(image.complete&&image.naturalWidth)ctx.drawImage(image,(f%m.columns)*160,Math.floor(f/m.columns)*160,160,160,x,y,px,px);
+ for(const e of m.events||[]){if(f>=e.frame&&hit<e.frame){hit=e.frame;ring=clock;}}
+ if(clock-ring<220){const q=(clock-ring)/220;ctx.beginPath();ctx.ellipse(x+px*.55,y+px*.46,4+q*12,3+q*7,0,0,Math.PI*2);ctx.strokeStyle='rgba(255,250,237,'+(.65*(1-q))+')';ctx.stroke();}
+ phone.dataset.frame=f;phone.dataset.visibleCatWidth=Math.round(px*.64);
+}
+Promise.all(Object.values(img).map(x=>x.decode())).then(()=>{resize();new ResizeObserver(resize).observe(phone);set('idle');phone.dataset.ready='true';requestAnimationFrame(loop);}).catch(()=>document.querySelector('footer').textContent='All four WebP files must be beside this preview.');
+document.querySelector('#pet').onclick=()=>set('listen');document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>set(b.dataset.c));
+</script></body></html>

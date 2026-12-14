@@ -1,0 +1,7 @@
+dev.billu.preview.app-pngs-0 C:\Users\mengh\Billu-Character-Engine\android-preview\app\build\generated\res\pngs\debug
+dev.billu.preview.app-updated_navigation_xml-1 C:\Users\mengh\Billu-Character-Engine\android-preview\app\build\generated\updated_navigation_xml\debug
+dev.billu.preview.app-packageDebugResources-2 C:\Users\mengh\Billu-Character-Engine\android-preview\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+dev.billu.preview.app-packageDebugResources-3 C:\Users\mengh\Billu-Character-Engine\android-preview\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+dev.billu.preview.app-debug-4 C:\Users\mengh\Billu-Character-Engine\android-preview\app\build\intermediates\merged_res\debug\mergeDebugResources
+dev.billu.preview.app-debug-5 C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\debug\res
+dev.billu.preview.app-main-6 C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\res

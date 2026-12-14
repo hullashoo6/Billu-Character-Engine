@@ -1,0 +1,53 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:1-521
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:1-521
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:1-521
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:1-521
+	package
+		INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:70-510
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:70-510
+	android:extractNativeLibs
+		INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:83-116
+	android:hardwareAccelerated
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:246-280
+	android:allowBackup
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:117-144
+	android:theme
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:145-208
+	android:usesCleartextTraffic
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:209-245
+activity#dev.billu.preview.MainActivity
+ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:281-496
+	android:exported
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:320-343
+	android:name
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:291-319
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:344-485
+action#android.intent.action.MAIN
+ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:359-410
+	android:name
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:367-408
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:410-469
+	android:name
+		ADDED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml:1:420-467
+uses-sdk
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\mengh\Billu-Character-Engine\android-preview\app\src\main\AndroidManifest.xml

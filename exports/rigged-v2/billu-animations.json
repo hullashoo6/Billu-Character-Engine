@@ -1,0 +1,148 @@
+{
+  "fps": 24,
+  "actions": {
+    "Idle": {
+      "frames": 101,
+      "seconds": 4.167,
+      "loop": true
+    },
+    "Walk": {
+      "frames": 27,
+      "seconds": 1.083,
+      "loop": true
+    },
+    "Trot": {
+      "frames": 19,
+      "seconds": 0.75,
+      "loop": true
+    },
+    "Run": {
+      "frames": 15,
+      "seconds": 0.583,
+      "loop": true
+    },
+    "Sit": {
+      "frames": 39,
+      "seconds": 1.583,
+      "loop": false
+    },
+    "Stand": {
+      "frames": 39,
+      "seconds": 1.583,
+      "loop": false
+    },
+    "LieDown": {
+      "frames": 49,
+      "seconds": 2.0,
+      "loop": false
+    },
+    "Sleep": {
+      "frames": 107,
+      "seconds": 4.417,
+      "loop": true
+    },
+    "Wake": {
+      "frames": 49,
+      "seconds": 2.0,
+      "loop": false
+    },
+    "Stretch": {
+      "frames": 65,
+      "seconds": 2.667,
+      "loop": false
+    },
+    "Jump": {
+      "frames": 33,
+      "seconds": 1.333,
+      "loop": false
+    },
+    "Land": {
+      "frames": 13,
+      "seconds": 0.5,
+      "loop": false
+    },
+    "Groom": {
+      "frames": 83,
+      "seconds": 3.417,
+      "loop": false
+    },
+    "Pounce": {
+      "frames": 35,
+      "seconds": 1.417,
+      "loop": false
+    },
+    "Play": {
+      "frames": 63,
+      "seconds": 2.583,
+      "loop": false
+    },
+    "Dance": {
+      "frames": 67,
+      "seconds": 2.75,
+      "loop": false
+    },
+    "Listen": {
+      "frames": 41,
+      "seconds": 1.667,
+      "loop": false
+    },
+    "Think": {
+      "frames": 59,
+      "seconds": 2.417,
+      "loop": false
+    },
+    "Speak": {
+      "frames": 21,
+      "seconds": 0.833,
+      "loop": false
+    },
+    "Meow": {
+      "frames": 31,
+      "seconds": 1.25,
+      "loop": false
+    },
+    "Knock": {
+      "frames": 71,
+      "seconds": 2.917,
+      "loop": false
+    },
+    "Blink": {
+      "frames": 11,
+      "seconds": 0.417,
+      "loop": false
+    },
+    "EarFlick": {
+      "frames": 17,
+      "seconds": 0.667,
+      "loop": false
+    },
+    "TailFlick": {
+      "frames": 29,
+      "seconds": 1.167,
+      "loop": false
+    },
+    "LookLeft": {
+      "frames": 29,
+      "seconds": 1.167,
+      "loop": false
+    },
+    "LookRight": {
+      "frames": 29,
+      "seconds": 1.167,
+      "loop": false
+    },
+    "Touch": {
+      "frames": 29,
+      "seconds": 1.167,
+      "loop": false
+    },
+    "Happy": {
+      "frames": 37,
+      "seconds": 1.5,
+      "loop": false
+    }
+  },
+  "visual": "Mint CC0 calico geometry, warm-coat adaptation",
+  "axis": "glTF Y up, +Z forward",
+  "recommendedWidthDp": 84
+}

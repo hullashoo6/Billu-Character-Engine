@@ -1,0 +1,96 @@
+19:51:43 | INFO: Data are loaded, start creating Blender stuff
+19:51:44 | INFO: Blender create Mesh node 0
+19:51:44 | INFO: glTF import finished in 0.07s
+Clip Idle
+Clip Walk
+Clip Trot
+Clip Run
+Clip Sit
+Clip Stand
+Clip LieDown
+Clip Sleep
+Clip Wake
+Clip Stretch
+Clip Jump
+Clip Land
+Clip Groom
+Clip Pounce
+Clip Play
+Clip Dance
+Clip Listen
+Clip Think
+Clip Speak
+Clip Meow
+Clip Knock
+Clip Blink
+Clip EarFlick
+Clip TailFlick
+Clip LookLeft
+Clip LookRight
+Clip Touch
+Clip Happy
+INFO Draco mesh compression is available, use library at C:\Users\mengh\Billu-Character-Engine\.tool-cache\blender-4.5.17-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+19:51:55 | INFO: Starting glTF 2.0 export
+19:51:55 | INFO: Extracting primitive: Mesh_0
+19:51:55 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+19:51:55 | INFO: Primitives created: 1
+19:51:55 | INFO: Extracting primitive: Whisker cage
+19:51:55 | INFO: Primitives created: 1
+19:52:01 | INFO: Finished glTF 2.0 export in 6.1456685066223145 s
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Fra:10 Mem:75.92M (Peak 75.92M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Billu ΓÇó ginger coat
+Fra:10 Mem:75.92M (Peak 75.92M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render floor
+Fra:10 Mem:75.95M (Peak 75.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Edge
+Fra:10 Mem:75.95M (Peak 75.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bounce
+Fra:10 Mem:75.95M (Peak 75.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window
+Fra:10 Mem:75.95M (Peak 75.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pale tapered whiskers
+Fra:10 Mem:78.33M (Peak 78.34M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:10 Mem:76.78M (Peak 78.34M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Billu cinnamon fur
+Fra:10 Mem:108.80M (Peak 108.80M) | Time:00:00.05 | Mem:16.00M, Peak:16.00M | Scene, ViewLayer | Updating Images | Loading orm
+Fra:10 Mem:123.62M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Waiting for render to start
+Fra:10 Mem:123.62M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Scene
+Fra:10 Mem:123.62M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Shaders
+Fra:10 Mem:123.62M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:10 Mem:123.70M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Procedurals
+Fra:10 Mem:123.70M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Background
+Fra:10 Mem:123.70M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Camera
+Fra:10 Mem:123.70M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:10 Mem:123.70M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Objects
+Fra:10 Mem:123.70M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:10 Mem:123.71M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Particle Systems
+Fra:10 Mem:123.71M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:10 Mem:123.71M (Peak 124.80M) | Time:00:00.06 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Meshes
+Fra:10 Mem:124.81M (Peak 124.81M) | Time:00:00.08 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:10 Mem:124.81M (Peak 124.81M) | Time:00:00.08 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:10 Mem:126.26M (Peak 126.26M) | Time:00:00.08 | Mem:48.00M, Peak:48.00M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:10 Mem:126.26M (Peak 126.26M) | Time:00:00.08 | Mem:49.46M, Peak:49.46M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:10 Mem:126.26M (Peak 126.26M) | Time:00:00.08 | Mem:49.46M, Peak:49.46M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:10 Mem:126.26M (Peak 126.26M) | Time:00:00.09 | Mem:50.06M, Peak:50.06M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:10 Mem:126.26M (Peak 126.26M) | Time:00:00.10 | Mem:50.78M, Peak:51.38M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:10 Mem:126.26M (Peak 126.26M) | Time:00:00.10 | Mem:50.78M, Peak:51.38M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:10 Mem:126.83M (Peak 126.83M) | Time:00:00.10 | Mem:50.78M, Peak:51.38M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:10 Mem:126.83M (Peak 126.83M) | Time:00:00.10 | Mem:51.35M, Peak:51.38M | Scene, ViewLayer | Updating Objects Flags
+Fra:10 Mem:126.83M (Peak 126.83M) | Time:00:00.10 | Mem:51.35M, Peak:51.38M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.35M, Peak:51.38M | Scene, ViewLayer | Updating Images
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.35M, Peak:51.38M | Scene, ViewLayer | Updating Camera Volume
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.35M, Peak:51.38M | Scene, ViewLayer | Updating Lookup Tables
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Updating Lights
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Updating Integrator
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Updating Film
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.35M, Peak:51.43M | Scene, ViewLayer | Updating Lookup Tables
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Updating Baking
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:10 Mem:126.84M (Peak 126.84M) | Time:00:00.10 | Mem:51.43M, Peak:51.43M | Scene, ViewLayer | Sample 0/12
+Fra:10 Mem:152.44M (Peak 152.44M) | Time:00:00.74 | Remaining:00:07.02 | Mem:77.02M, Peak:77.02M | Scene, ViewLayer | Sample 1/12
+Fra:10 Mem:163.20M (Peak 179.36M) | Time:00:12.57 | Mem:77.02M, Peak:77.02M | Scene, ViewLayer | Sample 12/12
+Fra:10 Mem:163.20M (Peak 179.36M) | Time:00:12.57 | Mem:77.02M, Peak:77.02M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\mengh\Billu-Character-Engine\previews\v2\Billu-3D-portrait.png'
+Time: 00:12.82 (Saving: 00:00.24)
+
+
+Info: No new files have been packed
+Info: Saved as "Billu-Rigged.blend"
+
+Blender quit
